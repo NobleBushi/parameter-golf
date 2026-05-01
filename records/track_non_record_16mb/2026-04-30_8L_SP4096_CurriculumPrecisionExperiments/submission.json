@@ -1,0 +1,24 @@
+{
+  "author": "Brian Leber",
+  "github_id": "NobleBushi",
+  "name": "8L SP4096 Curriculum Precision Experiments",
+  "blurb": "Systematic ablation of mixed-precision training curricula (INT4/INT8/FP16 orderings) on 8-9L GPT with SP4096 tokenizer. Key finding: curriculum ordering does not improve over no-curriculum baseline when using int8+zlib submission format; compression and architecture are the true levers.",
+  "date": "2026-04-30",
+  "track": "non_record_16mb",
+  "val_loss": 2.86277486,
+  "val_bpb": 1.24333014,
+  "val_bpb_std": null,
+  "seeds": [42],
+  "seed_results": {
+    "42": {
+      "val_loss": 2.86277486,
+      "val_bpb": 1.24333014,
+      "artifact_bytes": 15517055,
+      "steps": 18000
+    }
+  },
+  "hardware": "1x RTX 3060 12GB",
+  "pytorch_version": "2.6.0+cu124",
+  "bytes_total": 15572593,
+  "bytes_code": 55538
+}
